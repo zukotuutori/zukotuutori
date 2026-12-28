@@ -24,7 +24,7 @@ Feel free to contact me for collaboration, questions about my projects or anythi
 ## Frameworks, engines & tools
 <p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=apple,tauri,angular,electron,docker,postgres" />
+    <img src="https://skillicons.dev/icons?i=apple,tauri,angular,docker,postgres" />
   </a>
 </p>
 
